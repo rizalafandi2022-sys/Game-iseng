@@ -1,0 +1,5 @@
+{
+  "name": "Anime Run: Multiverse Dash",
+  "description": "An endless runner game featuring unique anime archetypes. Run, jump, and generate your own anime episode summary using Gemini AI based on your performance.",
+  "requestFramePermissions": []
+}
